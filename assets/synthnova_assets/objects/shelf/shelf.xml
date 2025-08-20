@@ -1,0 +1,126 @@
+<mujoco model="shelf">
+  <default>
+    <default class="visual">
+      <geom group="1" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="0" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <texture type="2d" name="material_0" file="material_0.png"/>
+    <material name="material_0" texture="material_0" specular="0.4000000000000001" shininess="0.000999999"/>
+    <mesh name="shelf" file="shelf.obj"/>
+    <mesh name="shelf_collision_0" file="shelf_collision_0.obj"/>
+    <mesh name="shelf_collision_1" file="shelf_collision_1.obj"/>
+    <mesh name="shelf_collision_2" file="shelf_collision_2.obj"/>
+    <mesh name="shelf_collision_3" file="shelf_collision_3.obj"/>
+    <mesh name="shelf_collision_4" file="shelf_collision_4.obj"/>
+    <mesh name="shelf_collision_5" file="shelf_collision_5.obj"/>
+    <mesh name="shelf_collision_6" file="shelf_collision_6.obj"/>
+    <mesh name="shelf_collision_7" file="shelf_collision_7.obj"/>
+    <mesh name="shelf_collision_8" file="shelf_collision_8.obj"/>
+    <mesh name="shelf_collision_9" file="shelf_collision_9.obj"/>
+    <mesh name="shelf_collision_10" file="shelf_collision_10.obj"/>
+    <mesh name="shelf_collision_11" file="shelf_collision_11.obj"/>
+    <mesh name="shelf_collision_12" file="shelf_collision_12.obj"/>
+    <mesh name="shelf_collision_13" file="shelf_collision_13.obj"/>
+    <mesh name="shelf_collision_14" file="shelf_collision_14.obj"/>
+    <mesh name="shelf_collision_15" file="shelf_collision_15.obj"/>
+    <mesh name="shelf_collision_16" file="shelf_collision_16.obj"/>
+    <mesh name="shelf_collision_17" file="shelf_collision_17.obj"/>
+    <mesh name="shelf_collision_18" file="shelf_collision_18.obj"/>
+    <mesh name="shelf_collision_19" file="shelf_collision_19.obj"/>
+    <mesh name="shelf_collision_20" file="shelf_collision_20.obj"/>
+    <mesh name="shelf_collision_21" file="shelf_collision_21.obj"/>
+    <mesh name="shelf_collision_22" file="shelf_collision_22.obj"/>
+    <mesh name="shelf_collision_23" file="shelf_collision_23.obj"/>
+    <mesh name="shelf_collision_24" file="shelf_collision_24.obj"/>
+    <mesh name="shelf_collision_25" file="shelf_collision_25.obj"/>
+    <mesh name="shelf_collision_26" file="shelf_collision_26.obj"/>
+    <mesh name="shelf_collision_27" file="shelf_collision_27.obj"/>
+    <mesh name="shelf_collision_28" file="shelf_collision_28.obj"/>
+    <mesh name="shelf_collision_29" file="shelf_collision_29.obj"/>
+    <mesh name="shelf_collision_30" file="shelf_collision_30.obj"/>
+    <mesh name="shelf_collision_31" file="shelf_collision_31.obj"/>
+    <mesh name="shelf_collision_32" file="shelf_collision_32.obj"/>
+    <mesh name="shelf_collision_33" file="shelf_collision_33.obj"/>
+    <mesh name="shelf_collision_34" file="shelf_collision_34.obj"/>
+    <mesh name="shelf_collision_35" file="shelf_collision_35.obj"/>
+    <mesh name="shelf_collision_36" file="shelf_collision_36.obj"/>
+    <mesh name="shelf_collision_37" file="shelf_collision_37.obj"/>
+    <mesh name="shelf_collision_38" file="shelf_collision_38.obj"/>
+    <mesh name="shelf_collision_39" file="shelf_collision_39.obj"/>
+    <mesh name="shelf_collision_40" file="shelf_collision_40.obj"/>
+    <mesh name="shelf_collision_41" file="shelf_collision_41.obj"/>
+    <mesh name="shelf_collision_42" file="shelf_collision_42.obj"/>
+    <mesh name="shelf_collision_43" file="shelf_collision_43.obj"/>
+    <mesh name="shelf_collision_44" file="shelf_collision_44.obj"/>
+    <mesh name="shelf_collision_45" file="shelf_collision_45.obj"/>
+    <mesh name="shelf_collision_46" file="shelf_collision_46.obj"/>
+    <mesh name="shelf_collision_47" file="shelf_collision_47.obj"/>
+    <mesh name="shelf_collision_48" file="shelf_collision_48.obj"/>
+    <mesh name="shelf_collision_49" file="shelf_collision_49.obj"/>
+    <mesh name="shelf_collision_50" file="shelf_collision_50.obj"/>
+    <mesh name="shelf_collision_51" file="shelf_collision_51.obj"/>
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom material="material_0" mesh="shelf" class="visual"/>
+        <geom mesh="shelf_collision_0" rgba="0.7469507885742105 0.5551399029079412 0.3992775358335544 1" class="collision"/>
+        <geom mesh="shelf_collision_1" rgba="0.41249731306221893 0.02344980048078449 0.8743314958485492 1" class="collision"/>
+        <geom mesh="shelf_collision_2" rgba="0.7243764162803307 0.11203075593232958 0.736450281787395 1" class="collision"/>
+        <geom mesh="shelf_collision_3" rgba="0.0676091062542945 0.4068225259089048 0.40492478982936175 1" class="collision"/>
+        <geom mesh="shelf_collision_4" rgba="0.7144383882899927 0.23898160200474583 0.7528217267540608 1" class="collision"/>
+        <geom mesh="shelf_collision_5" rgba="0.3739612668202653 0.5649782263920625 0.9822532597387555 1" class="collision"/>
+        <geom mesh="shelf_collision_6" rgba="0.33837899116539505 0.16720061669544783 0.5925154787286131 1" class="collision"/>
+        <geom mesh="shelf_collision_7" rgba="0.8207497394845701 0.053274298375208806 0.5544955026282979 1" class="collision"/>
+        <geom mesh="shelf_collision_8" rgba="0.2849221138390585 0.3823320371538306 0.3574201537618439 1" class="collision"/>
+        <geom mesh="shelf_collision_9" rgba="0.4038659497686856 0.10487408252739305 0.45560833692768843 1" class="collision"/>
+        <geom mesh="shelf_collision_10" rgba="0.32486799019218415 0.5005139963726107 0.7335391229301225 1" class="collision"/>
+        <geom mesh="shelf_collision_11" rgba="0.19085117942745522 0.4077268837735526 0.744135994309624 1" class="collision"/>
+        <geom mesh="shelf_collision_12" rgba="0.8794746896931787 0.03951855030207241 0.7932065753318606 1" class="collision"/>
+        <geom mesh="shelf_collision_13" rgba="0.8792866329716207 0.1710624669662968 0.13932879423875977 1" class="collision"/>
+        <geom mesh="shelf_collision_14" rgba="0.4867939805067313 0.41500617289396224 0.48968132336729664 1" class="collision"/>
+        <geom mesh="shelf_collision_15" rgba="0.28993894528858777 0.38478194248117537 0.550787117732163 1" class="collision"/>
+        <geom mesh="shelf_collision_16" rgba="0.22113136168530767 0.4155005599198871 0.043204207761473934 1" class="collision"/>
+        <geom mesh="shelf_collision_17" rgba="0.28429192411848103 0.3155216003260176 0.4207776658804725 1" class="collision"/>
+        <geom mesh="shelf_collision_18" rgba="0.8713359872218386 0.025838629063241303 0.9026227839603324 1" class="collision"/>
+        <geom mesh="shelf_collision_19" rgba="0.15068273355990702 0.6375038543357668 0.34678226694026393 1" class="collision"/>
+        <geom mesh="shelf_collision_20" rgba="0.9288596069426528 0.3423804504703146 0.5117128383372672 1" class="collision"/>
+        <geom mesh="shelf_collision_21" rgba="0.43826345032707736 0.11209556110493346 0.1574276620035262 1" class="collision"/>
+        <geom mesh="shelf_collision_22" rgba="0.9236627858444321 0.12200409897805153 0.850998795349661 1" class="collision"/>
+        <geom mesh="shelf_collision_23" rgba="0.49480319753141533 0.9423739760204033 0.8205382589342443 1" class="collision"/>
+        <geom mesh="shelf_collision_24" rgba="0.35528568684562645 0.6360410357382547 0.718745068699419 1" class="collision"/>
+        <geom mesh="shelf_collision_25" rgba="0.5508248674855365 0.22910424169605859 0.2510759699929398 1" class="collision"/>
+        <geom mesh="shelf_collision_26" rgba="0.16258968288742492 0.7461746027758216 0.024243994098589905 1" class="collision"/>
+        <geom mesh="shelf_collision_27" rgba="0.4303330076060087 0.6393519808830551 0.31099477992062896 1" class="collision"/>
+        <geom mesh="shelf_collision_28" rgba="0.3754916935906133 0.44091959618575094 0.7316289334105152 1" class="collision"/>
+        <geom mesh="shelf_collision_29" rgba="0.8309269842367747 0.8903279189320237 0.04214161093901958 1" class="collision"/>
+        <geom mesh="shelf_collision_30" rgba="0.2769403170561142 0.35660834904698724 0.06408107811521091 1" class="collision"/>
+        <geom mesh="shelf_collision_31" rgba="0.6114026182332989 0.9535253075885338 0.6768488099395727 1" class="collision"/>
+        <geom mesh="shelf_collision_32" rgba="0.3656513525781929 0.02073430100437923 0.2516982175854957 1" class="collision"/>
+        <geom mesh="shelf_collision_33" rgba="0.2568560158987321 0.8503480060410205 0.16391945950104214 1" class="collision"/>
+        <geom mesh="shelf_collision_34" rgba="0.09238503797459874 0.9240389245870663 0.8920167592019208 1" class="collision"/>
+        <geom mesh="shelf_collision_35" rgba="0.9518477836642644 0.7159906564082895 0.3257051482266029 1" class="collision"/>
+        <geom mesh="shelf_collision_36" rgba="0.9142700811614339 0.481092159943889 0.2659884040386491 1" class="collision"/>
+        <geom mesh="shelf_collision_37" rgba="0.7779480719480787 0.4538423187131275 0.7438660760605613 1" class="collision"/>
+        <geom mesh="shelf_collision_38" rgba="0.0057157746703795365 0.26442555675319124 0.954750738843452 1" class="collision"/>
+        <geom mesh="shelf_collision_39" rgba="0.2774767479189576 0.39393208482880426 0.043407960110732335 1" class="collision"/>
+        <geom mesh="shelf_collision_40" rgba="0.30731482563702794 0.29647403284728024 0.21966540999325646 1" class="collision"/>
+        <geom mesh="shelf_collision_41" rgba="0.9633689996313043 0.6761141921574007 0.39777094981811767 1" class="collision"/>
+        <geom mesh="shelf_collision_42" rgba="0.03356275605613035 0.3714192011809553 0.796699403321573 1" class="collision"/>
+        <geom mesh="shelf_collision_43" rgba="0.486815157908262 0.2685757126691627 0.37695039765720295 1" class="collision"/>
+        <geom mesh="shelf_collision_44" rgba="0.2592068972838898 0.9226062330519146 0.5477722018498088 1" class="collision"/>
+        <geom mesh="shelf_collision_45" rgba="0.18891245493799524 0.592285609219266 0.7405710273522068 1" class="collision"/>
+        <geom mesh="shelf_collision_46" rgba="0.5290533518371399 0.12498239847941484 0.6565607339510432 1" class="collision"/>
+        <geom mesh="shelf_collision_47" rgba="0.2863043932534136 0.06402218089209832 0.7631556908520692 1" class="collision"/>
+        <geom mesh="shelf_collision_48" rgba="0.7384892988210954 0.9875765723931881 0.06479479224301699 1" class="collision"/>
+        <geom mesh="shelf_collision_49" rgba="0.8361057017688932 0.9180233251854499 0.5950604107276805 1" class="collision"/>
+        <geom mesh="shelf_collision_50" rgba="0.013076405085006404 0.3086878991930564 0.6412764631294721 1" class="collision"/>
+        <geom mesh="shelf_collision_51" rgba="0.7435550192176187 0.6446286358559018 0.16527744458167104 1" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

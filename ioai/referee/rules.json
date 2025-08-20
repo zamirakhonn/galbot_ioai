@@ -1,0 +1,277 @@
+{
+    "successfully_moved_to_table": {
+        "phase" : "Starting",
+        "description" : "Robot successfully navigated to Object Arrangement Zone",
+        "score": 5,
+        "type" : "in_2d_range",
+        "range" : {
+            "x" : [-0.3, 0.3],
+            "y" : [-0.5, 0.5]
+        }
+    },
+    "no_collision_during_navigation_to_table" : {
+        "phase" : "Starting",
+        "description" : "No collision incidents during navigation",
+        "score": 5,
+        "type" : "no_collision",
+        "until" : "successfully_moved_to_table",
+        "collision_group" : [
+            [["galbot_one_foxtrot/omni_chassis_base_link"], ["table", "bin", "wall_1", "wall_2", "wall_3", "cone_1", "cone_2", "cone_3", "cone_4", "cone_5", "cone_6"]]
+        ]
+    },
+    "successfully_picked_up_cube" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful grab of cubic part (state-based/vision-based object detection)",
+        "score": 10,
+        "state_score": 1,
+        "type" : "pick_up",
+        "prerequisite" : [
+            "successfully_moved_to_table"
+        ],
+        "object1_name" : "cube"
+    },
+    "successfully_placed_cube" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful placement of cubic part in container (state-based/vision-based container detection)",
+        "score": 5,
+        "state_score": 1,
+        "type" : "in_3d_range",
+        "prerequisite" : [
+            "successfully_picked_up_cube"
+        ],
+        "object1_name" : "cube",
+        "object2_name" : "bin",
+        "range" : {
+            "x" : [-0.17, 0.17],
+            "y" : [-0.1, 0.1],
+            "z" : [ 0.0, 0.25]
+        }
+    },
+    "successfully_picked_up_power_drill" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful grab of Electric drill (state-based/vision-based object detection)",
+        "score": 10,
+        "state_score": 1,
+        "type" : "pick_up",
+        "prerequisite" : [
+            "successfully_moved_to_table"
+        ],
+        "object1_name" : "power_drill"
+    },
+    "successfully_placed_power_drill" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful placement of electric drill  in container (state-based/vision-based container detection)",
+        "score": 5,
+        "state_score": 1,
+        "type" : "in_3d_range",
+        "prerequisite" : [
+            "successfully_picked_up_power_drill"
+        ],
+        "object1_name" : "power_drill",
+        "object2_name" : "bin",
+        "range" : {
+            "x" : [-0.17, 0.17],
+            "y" : [-0.1, 0.1],
+            "z" : [ 0.0, 0.25]
+        }
+    },
+    "successfully_picked_up_extrusion" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful grab of extrusion (state-based/vision-based object detection)",
+        "score": 10,
+        "state_score": 1,
+        "type" : "pick_up",
+        "prerequisite" : [
+            "successfully_moved_to_table"
+        ],
+        "object1_name" : "extrusion"
+    },
+    "successfully_placed_extrusion" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful placement of extrusion in container (state-based/vision-based container detection)",
+        "score": 5,
+        "state_score": 1,
+        "type" : "in_3d_range",
+        "prerequisite" : [
+            "successfully_picked_up_extrusion"
+        ],
+        "object1_name" : "extrusion",
+        "object2_name" : "bin",
+        "range" : {
+            "x" : [-0.17, 0.17],
+            "y" : [-0.1, 0.1],
+            "z" : [ 0.0, 0.25]
+        }
+    },
+    "successfully_picked_up_mystery_object": {
+        "phase" : "Object Grasping",
+        "description" : "Successful grab of galbot toy (state-based/vision-based object detection)",
+        "score": 30,
+        "state_score": 1,
+        "type" : "pick_up",
+        "prerequisite" : [
+            "successfully_moved_to_table"
+        ],
+        "object1_name" : "toy"
+    },
+    "successfully_placed_mystery_object_in_bin" : {
+        "phase" : "Object Grasping",
+        "description" : "Successful placement of galbot toy in container (state-based/vision-based container detection)",
+        "score": 15,
+        "state_score": 3,
+        "type" : "in_3d_range",
+        "prerequisite" : [
+            "successfully_picked_up_mystery_object"
+        ],
+        "object1_name" : "toy",
+        "object2_name" : "bin",
+        "range" : {
+            "x" : [-0.17, 0.17],
+            "y" : [-0.1, 0.1],
+            "z" : [ 0.0, 0.25]
+        }
+    },
+    "no_collision_during_grasping_and_placement" : {
+        "phase" : "Object Grasping",
+        "description" : "No collision incidents during manipulation",
+        "score": 10,
+        "type" : "no_collision",
+        "prerequisite" : [
+            "successfully_picked_up_power_drill",
+            "successfully_picked_up_cube",
+            "successfully_picked_up_extrusion"
+        ],
+        "until" : "successfully_moved_to_bin_pickup_zone",
+        "collision_group" : [
+            [["galbot_one_foxtrot/omni_chassis_base_link"], ["table", "bin", "wall_1", "wall_2", "wall_3", "cone_1", "cone_2", "cone_3", "cone_4", "cone_5", "cone_6"]]
+        ]
+    },
+    "successfully_moved_to_bin_pickup_zone": {
+        "phase" : "Collection",
+        "description" : "Robot successfully navigated  to Container Pickup Zone",
+        "score": 5,
+        "type" : "in_2d_range",
+        "prerequisite" : [
+            "successfully_moved_to_table"
+        ],
+        "range" : {
+            "x" : [0.35, 0.95],
+            "y" : [0.6, 1.2]
+        }
+    },
+    "no_collision_during_collection_movement": {
+        "phase" : "Collection",
+        "description" : "No collision incidents during collection process",
+        "score": 10,
+        "type" : "no_collision",
+        "prerequisite" : [
+            "successfully_moved_to_table"
+        ],
+        "until" : "successfully_moved_to_bin_pickup_zone",
+        "collision_group" : [
+            [["galbot_one_foxtrot/omni_chassis_base_link"], ["table", "bin", "wall_1", "wall_2", "wall_3", "cone_1", "cone_2", "cone_3", "cone_4", "cone_5", "cone_6"]]
+        ]
+    },
+    "successfully_grasped_bin" : {
+        "phase" : "Collection",
+        "description" : "Successful grasp and lift of storage container",
+        "score": 10,
+        "type" : "pick_up_dual",
+        "prerequisite" : [
+            "successfully_moved_to_bin_pickup_zone"
+        ],
+        "object1_name" : "bin"
+    },
+    "successfully_grasped_bin_with_both_hands" : {
+        "phase" : "Collection",
+        "description" : "Successful dual-hand grasp of container",
+        "score": 30,
+        "type" : "hold_dual",
+        "prerequisite" : [
+            "successfully_grasped_bin"
+        ],
+        "until" : "successfully_moved_to_shelf",
+        "object1_name" : "bin"
+    },
+    "no_collision_during_bin_transport": {
+        "phase" : "Placement",
+        "description" : "No collision incidents during navigation to container placement area",
+        "score": 5,
+        "type" : "no_collision",
+        "prerequisite" : [
+            "successfully_grasped_bin"
+        ],
+        "until" : "successfully_moved_to_shelf",
+        "collision_group" : [
+            [["galbot_one_foxtrot/omni_chassis_base_link"], ["table", "bin", "wall_1", "wall_2", "wall_3", "cone_1", "cone_2", "cone_3", "cone_4", "cone_5", "cone_6"]]
+        ]
+    },
+    "successfully_moved_to_shelf" : {
+        "phase" : "Placement",
+        "description" : "Robot successfully navigated to Container Placement Zone",
+        "score": 5,
+        "type" : "in_2d_range",
+        "prerequisite" : [
+            "successfully_moved_to_bin_pickup_zone"
+        ],
+        "range" : {
+            "x" : [2.6, 3.4],
+            "y" : [3.5, 4.5]
+        }
+    },
+    "successfully_placed_bin_on_shelf": {
+        "phase" : "Placement",
+        "description" : "Successful Placement of the Container on any level of the Container Rack",
+        "score": 10,
+        "type" : "in_3d_range",
+        "prerequisite" : [
+            "successfully_moved_to_shelf"
+        ],
+        "object1_name" : "bin",
+        "object2_name" : "shelf",
+        "range" : {
+            "x" : [-1.0, 1.0],
+            "y" : [-0.5, 0.5],
+            "z" : [ 0.0, 2.0]
+        }
+    },
+    "no_collision_during_bin_placement" : {
+        "phase" : "Placement",
+        "description" : "No collision incidents during container placement operation",
+        "score": 10,
+        "type" : "no_collision",
+        "prerequisite" : [
+            "successfully_grasped_bin"
+        ],
+        "until" : "successfully_moved_to_shelf",
+        "collision_group" : [
+            [["galbot_one_foxtrot/omni_chassis_base_link"], ["table", "bin", "wall_1", "wall_2", "wall_3", "cone_1", "cone_2", "cone_3", "cone_4", "cone_5", "cone_6"]]
+        ]
+    },
+    "successfully_moved_to_end_zone": {
+        "phase" : "Ending",
+        "description" : "Robot successfully navigated to end zone",
+        "score": 5,
+        "type" : "in_2d_range",
+        "prerequisite" : [
+            "successfully_moved_to_shelf"
+        ],
+        "range" : {
+            "x" : [ 3.6, 4.4],
+            "y" : [-0.4, 0.4]
+        }
+    },
+    "no_collision_during_final_movement": {
+        "phase" : "Ending",
+        "description" : "No collision incidents during navigation to end zone",
+        "score": 5,
+        "type" : "no_collision",
+        "prerequisite" : [
+            "successfully_moved_to_shelf"
+        ],
+        "until" : "successfully_moved_to_end_zone",
+        "collision_group" : [
+            [["galbot_one_foxtrot/omni_chassis_base_link"], ["table", "bin", "wall_1", "wall_2", "wall_3", "cone_1", "cone_2", "cone_3", "cone_4", "cone_5", "cone_6"]]
+        ]
+    }
+}

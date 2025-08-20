@@ -1,0 +1,108 @@
+<mujoco model="mug">
+  <default>
+    <default class="visual">
+      <geom group="1" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="0" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <mesh name="mug" file="mug.obj"/>
+    <mesh name="mug_collision_0" file="mug_collision_0.obj"/>
+    <mesh name="mug_collision_1" file="mug_collision_1.obj"/>
+    <mesh name="mug_collision_2" file="mug_collision_2.obj"/>
+    <mesh name="mug_collision_3" file="mug_collision_3.obj"/>
+    <mesh name="mug_collision_4" file="mug_collision_4.obj"/>
+    <mesh name="mug_collision_5" file="mug_collision_5.obj"/>
+    <mesh name="mug_collision_6" file="mug_collision_6.obj"/>
+    <mesh name="mug_collision_7" file="mug_collision_7.obj"/>
+    <mesh name="mug_collision_8" file="mug_collision_8.obj"/>
+    <mesh name="mug_collision_9" file="mug_collision_9.obj"/>
+    <mesh name="mug_collision_10" file="mug_collision_10.obj"/>
+    <mesh name="mug_collision_11" file="mug_collision_11.obj"/>
+    <mesh name="mug_collision_12" file="mug_collision_12.obj"/>
+    <mesh name="mug_collision_13" file="mug_collision_13.obj"/>
+    <mesh name="mug_collision_14" file="mug_collision_14.obj"/>
+    <mesh name="mug_collision_15" file="mug_collision_15.obj"/>
+    <mesh name="mug_collision_16" file="mug_collision_16.obj"/>
+    <mesh name="mug_collision_17" file="mug_collision_17.obj"/>
+    <mesh name="mug_collision_18" file="mug_collision_18.obj"/>
+    <mesh name="mug_collision_19" file="mug_collision_19.obj"/>
+    <mesh name="mug_collision_20" file="mug_collision_20.obj"/>
+    <mesh name="mug_collision_21" file="mug_collision_21.obj"/>
+    <mesh name="mug_collision_22" file="mug_collision_22.obj"/>
+    <mesh name="mug_collision_23" file="mug_collision_23.obj"/>
+    <mesh name="mug_collision_24" file="mug_collision_24.obj"/>
+    <mesh name="mug_collision_25" file="mug_collision_25.obj"/>
+    <mesh name="mug_collision_26" file="mug_collision_26.obj"/>
+    <mesh name="mug_collision_27" file="mug_collision_27.obj"/>
+    <mesh name="mug_collision_28" file="mug_collision_28.obj"/>
+    <mesh name="mug_collision_29" file="mug_collision_29.obj"/>
+    <mesh name="mug_collision_30" file="mug_collision_30.obj"/>
+    <mesh name="mug_collision_31" file="mug_collision_31.obj"/>
+    <mesh name="mug_collision_32" file="mug_collision_32.obj"/>
+    <mesh name="mug_collision_33" file="mug_collision_33.obj"/>
+    <mesh name="mug_collision_34" file="mug_collision_34.obj"/>
+    <mesh name="mug_collision_35" file="mug_collision_35.obj"/>
+    <mesh name="mug_collision_36" file="mug_collision_36.obj"/>
+    <mesh name="mug_collision_37" file="mug_collision_37.obj"/>
+    <mesh name="mug_collision_38" file="mug_collision_38.obj"/>
+    <mesh name="mug_collision_39" file="mug_collision_39.obj"/>
+    <mesh name="mug_collision_40" file="mug_collision_40.obj"/>
+    <mesh name="mug_collision_41" file="mug_collision_41.obj"/>
+    <mesh name="mug_collision_42" file="mug_collision_42.obj"/>
+    <mesh name="mug_collision_43" file="mug_collision_43.obj"/>
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom mesh="mug" class="visual"/>
+        <geom mesh="mug_collision_0" rgba="0.38319361769751237 0.7918773000255394 0.8021895683783113 1" class="collision"/>
+        <geom mesh="mug_collision_1" rgba="0.8194685040662993 0.2818696366437101 0.12244181136583598 1" class="collision"/>
+        <geom mesh="mug_collision_2" rgba="0.46481361903422047 0.2243438306837845 0.132941552830681 1" class="collision"/>
+        <geom mesh="mug_collision_3" rgba="0.5725015223506659 0.04115248453540832 0.4656092865225455 1" class="collision"/>
+        <geom mesh="mug_collision_4" rgba="0.697005093002741 0.7213860347785152 0.6571888392444927 1" class="collision"/>
+        <geom mesh="mug_collision_5" rgba="0.4678218678482404 0.5123843654144553 0.05111286059801923 1" class="collision"/>
+        <geom mesh="mug_collision_6" rgba="0.6172340597414584 0.6613733307413646 0.12324079214546413 1" class="collision"/>
+        <geom mesh="mug_collision_7" rgba="0.4168091828785241 0.14025717999818488 0.9559439638561764 1" class="collision"/>
+        <geom mesh="mug_collision_8" rgba="0.7709110606116212 0.2722873357874295 0.05685060438622036 1" class="collision"/>
+        <geom mesh="mug_collision_9" rgba="0.30479840350554244 0.3181586526293323 0.8198595053970439 1" class="collision"/>
+        <geom mesh="mug_collision_10" rgba="0.2704558653341661 0.6481255775211388 0.8329307931813641 1" class="collision"/>
+        <geom mesh="mug_collision_11" rgba="0.4501561176222193 0.26388505196714274 0.41865563216328705 1" class="collision"/>
+        <geom mesh="mug_collision_12" rgba="0.31819591676443404 0.041782154606289645 0.012036777324470727 1" class="collision"/>
+        <geom mesh="mug_collision_13" rgba="0.524025535578948 0.019976788285448133 0.7301371251716057 1" class="collision"/>
+        <geom mesh="mug_collision_14" rgba="0.4480056192875581 0.45464607831813875 0.9819968264529708 1" class="collision"/>
+        <geom mesh="mug_collision_15" rgba="0.49796353134904314 0.008943745198369712 0.4604895793750129 1" class="collision"/>
+        <geom mesh="mug_collision_16" rgba="0.19316073831758662 0.4251408467670984 0.4764975036679746 1" class="collision"/>
+        <geom mesh="mug_collision_17" rgba="0.6283901596808249 0.9802547036635133 0.8449090401780703 1" class="collision"/>
+        <geom mesh="mug_collision_18" rgba="0.417206402026735 0.5007376652563854 0.6608916725381347 1" class="collision"/>
+        <geom mesh="mug_collision_19" rgba="0.5299690833013481 0.8430342565584041 0.7271890133438578 1" class="collision"/>
+        <geom mesh="mug_collision_20" rgba="0.06915718032867502 0.10058428744399062 0.008777101266450371 1" class="collision"/>
+        <geom mesh="mug_collision_21" rgba="0.3725116913405947 0.5310711503110109 0.42934716873364365 1" class="collision"/>
+        <geom mesh="mug_collision_22" rgba="0.5818538452551074 0.9119872042243108 0.15078535380097458 1" class="collision"/>
+        <geom mesh="mug_collision_23" rgba="0.48035679368718043 0.029535646629745838 0.28360339061728645 1" class="collision"/>
+        <geom mesh="mug_collision_24" rgba="0.492638445517935 0.7311477004146337 0.4767722068590542 1" class="collision"/>
+        <geom mesh="mug_collision_25" rgba="0.8665649141061355 0.3469342832600004 0.8802404831342926 1" class="collision"/>
+        <geom mesh="mug_collision_26" rgba="0.46447458303110256 0.30356557769423964 0.21419459889895232 1" class="collision"/>
+        <geom mesh="mug_collision_27" rgba="0.2027817822662764 0.07284315935857821 0.6006307379873392 1" class="collision"/>
+        <geom mesh="mug_collision_28" rgba="0.28446564620812 0.06981998791404631 0.246530908271137 1" class="collision"/>
+        <geom mesh="mug_collision_29" rgba="0.5595251444047229 0.8150742866173686 0.5999208785246781 1" class="collision"/>
+        <geom mesh="mug_collision_30" rgba="0.14739355890669648 0.4128144106487277 0.4209337809040188 1" class="collision"/>
+        <geom mesh="mug_collision_31" rgba="0.3862945579572593 0.6593494953813259 0.9759031473381273 1" class="collision"/>
+        <geom mesh="mug_collision_32" rgba="0.7817451375800379 0.7212816023764446 0.40844325187425634 1" class="collision"/>
+        <geom mesh="mug_collision_33" rgba="0.09556983853945489 0.6290627225732576 0.059828951994755686 1" class="collision"/>
+        <geom mesh="mug_collision_34" rgba="0.08082411676637158 0.23363484660354006 0.1364676264027973 1" class="collision"/>
+        <geom mesh="mug_collision_35" rgba="0.7287940905950343 0.2500680348775465 0.74921165357907 1" class="collision"/>
+        <geom mesh="mug_collision_36" rgba="0.48157789667435746 0.5915111550244448 0.4132983901855203 1" class="collision"/>
+        <geom mesh="mug_collision_37" rgba="0.42112594874404696 0.223720690283724 0.03603781815010265 1" class="collision"/>
+        <geom mesh="mug_collision_38" rgba="0.7578577052207788 0.022648830600440872 0.20720222916951758 1" class="collision"/>
+        <geom mesh="mug_collision_39" rgba="0.045644480787661146 0.2828035558643788 0.9990323310480758 1" class="collision"/>
+        <geom mesh="mug_collision_40" rgba="0.7275492255377127 0.08614573081121568 0.5626540771663124 1" class="collision"/>
+        <geom mesh="mug_collision_41" rgba="0.2285565160675893 0.7025233128277099 0.03375322623459842 1" class="collision"/>
+        <geom mesh="mug_collision_42" rgba="0.52811111012202 0.15713494929369298 0.160457889316021 1" class="collision"/>
+        <geom mesh="mug_collision_43" rgba="0.24656682530326723 0.5550335683094876 0.05751532282692029 1" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,94 @@
+<mujoco model="cone">
+  <default>
+    <default class="visual">
+      <geom group="1" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="0" type="mesh" density="10"/>
+    </default>
+  </default>
+  <asset>
+    <texture type="2d" name="material_0" file="material_0.png"/>
+    <material name="material_0" texture="material_0" specular="0.4000000000000001" shininess="0.000999999"/>
+    <mesh name="cone" file="cone.obj"/>
+    <mesh name="cone_collision_0" file="cone_collision_0.obj"/>
+    <mesh name="cone_collision_1" file="cone_collision_1.obj"/>
+    <mesh name="cone_collision_2" file="cone_collision_2.obj"/>
+    <mesh name="cone_collision_3" file="cone_collision_3.obj"/>
+    <mesh name="cone_collision_4" file="cone_collision_4.obj"/>
+    <mesh name="cone_collision_5" file="cone_collision_5.obj"/>
+    <mesh name="cone_collision_6" file="cone_collision_6.obj"/>
+    <mesh name="cone_collision_7" file="cone_collision_7.obj"/>
+    <mesh name="cone_collision_8" file="cone_collision_8.obj"/>
+    <mesh name="cone_collision_9" file="cone_collision_9.obj"/>
+    <mesh name="cone_collision_10" file="cone_collision_10.obj"/>
+    <mesh name="cone_collision_11" file="cone_collision_11.obj"/>
+    <mesh name="cone_collision_12" file="cone_collision_12.obj"/>
+    <mesh name="cone_collision_13" file="cone_collision_13.obj"/>
+    <mesh name="cone_collision_14" file="cone_collision_14.obj"/>
+    <mesh name="cone_collision_15" file="cone_collision_15.obj"/>
+    <mesh name="cone_collision_16" file="cone_collision_16.obj"/>
+    <mesh name="cone_collision_17" file="cone_collision_17.obj"/>
+    <mesh name="cone_collision_18" file="cone_collision_18.obj"/>
+    <mesh name="cone_collision_19" file="cone_collision_19.obj"/>
+    <mesh name="cone_collision_20" file="cone_collision_20.obj"/>
+    <mesh name="cone_collision_21" file="cone_collision_21.obj"/>
+    <mesh name="cone_collision_22" file="cone_collision_22.obj"/>
+    <mesh name="cone_collision_23" file="cone_collision_23.obj"/>
+    <mesh name="cone_collision_24" file="cone_collision_24.obj"/>
+    <mesh name="cone_collision_25" file="cone_collision_25.obj"/>
+    <mesh name="cone_collision_26" file="cone_collision_26.obj"/>
+    <mesh name="cone_collision_27" file="cone_collision_27.obj"/>
+    <mesh name="cone_collision_28" file="cone_collision_28.obj"/>
+    <mesh name="cone_collision_29" file="cone_collision_29.obj"/>
+    <mesh name="cone_collision_30" file="cone_collision_30.obj"/>
+    <mesh name="cone_collision_31" file="cone_collision_31.obj"/>
+    <mesh name="cone_collision_32" file="cone_collision_32.obj"/>
+    <mesh name="cone_collision_33" file="cone_collision_33.obj"/>
+    <mesh name="cone_collision_34" file="cone_collision_34.obj"/>
+    <mesh name="cone_collision_35" file="cone_collision_35.obj"/>
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom material="material_0" mesh="cone" class="visual"/>
+        <geom mesh="cone_collision_0" rgba="0.8443257579809135 0.7112512608114421 0.8687634306901773 1" class="collision"/>
+        <geom mesh="cone_collision_1" rgba="0.9273937006804708 0.9797280640283876 0.9338816777555106 1" class="collision"/>
+        <geom mesh="cone_collision_2" rgba="0.9341054163827357 0.7905046435854446 0.40027953467174093 1" class="collision"/>
+        <geom mesh="cone_collision_3" rgba="0.7400477454205551 0.06019582893315578 0.7566543155130162 1" class="collision"/>
+        <geom mesh="cone_collision_4" rgba="0.7675773714243935 0.29522038937139794 0.45870413203128757 1" class="collision"/>
+        <geom mesh="cone_collision_5" rgba="0.7673844622239506 0.45782281894304167 0.7057397785803642 1" class="collision"/>
+        <geom mesh="cone_collision_6" rgba="0.5775239880289569 0.1699871435959699 0.9730078701112015 1" class="collision"/>
+        <geom mesh="cone_collision_7" rgba="0.8528851974950156 0.02813678194971514 0.22914275298650322 1" class="collision"/>
+        <geom mesh="cone_collision_8" rgba="0.9375239250372117 0.16065680416275274 0.5248804036980451 1" class="collision"/>
+        <geom mesh="cone_collision_9" rgba="0.6016830729617897 0.7521650660977635 0.16132323742464005 1" class="collision"/>
+        <geom mesh="cone_collision_10" rgba="0.1228133529484855 0.6711406470604874 0.6467647400287302 1" class="collision"/>
+        <geom mesh="cone_collision_11" rgba="0.04995118595180714 0.2343860199696881 0.12099605383084777 1" class="collision"/>
+        <geom mesh="cone_collision_12" rgba="0.8177960501245711 0.9770364720251252 0.6642363498041146 1" class="collision"/>
+        <geom mesh="cone_collision_13" rgba="0.7042822507976308 0.6628915157632084 0.987399982835523 1" class="collision"/>
+        <geom mesh="cone_collision_14" rgba="0.4537323384239329 0.7606822794565528 0.36771685744256244 1" class="collision"/>
+        <geom mesh="cone_collision_15" rgba="0.2645412668988736 0.32690432655568735 0.7704281677027512 1" class="collision"/>
+        <geom mesh="cone_collision_16" rgba="0.9187771928419529 0.14343575750786874 0.7586805819176053 1" class="collision"/>
+        <geom mesh="cone_collision_17" rgba="0.7462993712193295 0.7761955895129534 0.9528117610329979 1" class="collision"/>
+        <geom mesh="cone_collision_18" rgba="0.527594184317387 0.9275025770789753 0.6811609279887924 1" class="collision"/>
+        <geom mesh="cone_collision_19" rgba="0.3205870905574729 0.7091216968933445 0.5683759622250631 1" class="collision"/>
+        <geom mesh="cone_collision_20" rgba="0.7546337630709904 0.9710939815601886 0.4650227175931717 1" class="collision"/>
+        <geom mesh="cone_collision_21" rgba="0.2850018391713365 0.38180096745058467 0.14047471058813144 1" class="collision"/>
+        <geom mesh="cone_collision_22" rgba="0.6819873167747266 0.6336009257271684 0.7021660210437598 1" class="collision"/>
+        <geom mesh="cone_collision_23" rgba="0.1532992391124074 0.14201585955218565 0.8518122121787979 1" class="collision"/>
+        <geom mesh="cone_collision_24" rgba="0.44445141569085433 0.5889084093410751 0.3033827953321482 1" class="collision"/>
+        <geom mesh="cone_collision_25" rgba="0.27828901591873745 0.2510324366013048 0.5075136962626267 1" class="collision"/>
+        <geom mesh="cone_collision_26" rgba="0.6616106199309014 0.7399143058828994 0.06616869916811985 1" class="collision"/>
+        <geom mesh="cone_collision_27" rgba="0.6369867055499504 0.9745858561523691 0.6679468691821376 1" class="collision"/>
+        <geom mesh="cone_collision_28" rgba="0.7356047439683959 0.33289776216008393 0.8367937220394217 1" class="collision"/>
+        <geom mesh="cone_collision_29" rgba="0.5181551605730437 0.17248008574328877 0.12029916883689584 1" class="collision"/>
+        <geom mesh="cone_collision_30" rgba="0.8531802948231498 0.6178499862806759 0.03679942327665342 1" class="collision"/>
+        <geom mesh="cone_collision_31" rgba="0.03373782011762194 0.4746384302357275 0.5335592454960725 1" class="collision"/>
+        <geom mesh="cone_collision_32" rgba="0.0997015644416952 0.22946215680330295 0.6154551058873728 1" class="collision"/>
+        <geom mesh="cone_collision_33" rgba="0.13706619411095322 0.6797511689322219 0.8430168563093 1" class="collision"/>
+        <geom mesh="cone_collision_34" rgba="0.7276195479735297 0.39765729771030756 0.33641060901643893 1" class="collision"/>
+        <geom mesh="cone_collision_35" rgba="0.5054474487557965 0.5437378678783892 0.7585770571075104 1" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

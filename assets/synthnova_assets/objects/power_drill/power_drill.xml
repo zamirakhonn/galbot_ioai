@@ -1,0 +1,53 @@
+<mujoco model="power_drill">
+  <default>
+    <default class="visual">
+      <geom group="1" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="0" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="material_0" specular="0.0" shininess="0.0" rgba="0.800000 0.800000 0.800000 1.000000"/>
+    <mesh name="power_drill" file="power_drill.obj"/>
+    <mesh name="power_drill_collision_0" file="power_drill_collision_0.obj"/>
+    <mesh name="power_drill_collision_1" file="power_drill_collision_1.obj"/>
+    <mesh name="power_drill_collision_2" file="power_drill_collision_2.obj"/>
+    <mesh name="power_drill_collision_3" file="power_drill_collision_3.obj"/>
+    <mesh name="power_drill_collision_4" file="power_drill_collision_4.obj"/>
+    <mesh name="power_drill_collision_5" file="power_drill_collision_5.obj"/>
+    <mesh name="power_drill_collision_6" file="power_drill_collision_6.obj"/>
+    <mesh name="power_drill_collision_7" file="power_drill_collision_7.obj"/>
+    <mesh name="power_drill_collision_8" file="power_drill_collision_8.obj"/>
+    <mesh name="power_drill_collision_9" file="power_drill_collision_9.obj"/>
+    <mesh name="power_drill_collision_10" file="power_drill_collision_10.obj"/>
+    <mesh name="power_drill_collision_11" file="power_drill_collision_11.obj"/>
+    <mesh name="power_drill_collision_12" file="power_drill_collision_12.obj"/>
+    <mesh name="power_drill_collision_13" file="power_drill_collision_13.obj"/>
+    <mesh name="power_drill_collision_14" file="power_drill_collision_14.obj"/>
+    <mesh name="power_drill_collision_15" file="power_drill_collision_15.obj"/>
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom material="material_0" mesh="power_drill" class="visual"/>
+        <geom mesh="power_drill_collision_0" rgba="0.9778038433729702 0.5313122733413662 0.5320754469806913 1" class="collision"/>
+        <geom mesh="power_drill_collision_1" rgba="0.26175382319324625 0.5386582900782007 0.4904746319968889 1" class="collision"/>
+        <geom mesh="power_drill_collision_2" rgba="0.579601633073333 0.38896279615947493 0.8035699158156704 1" class="collision"/>
+        <geom mesh="power_drill_collision_3" rgba="0.4402115400001201 0.1336295934859827 0.23418405550099686 1" class="collision"/>
+        <geom mesh="power_drill_collision_4" rgba="0.29891637389098435 0.3752201390564105 0.6997729204703027 1" class="collision"/>
+        <geom mesh="power_drill_collision_5" rgba="0.8106704089759585 0.7249167337538956 0.2721700442254582 1" class="collision"/>
+        <geom mesh="power_drill_collision_6" rgba="0.9076937285924436 0.22601049976023369 0.3083401064170437 1" class="collision"/>
+        <geom mesh="power_drill_collision_7" rgba="0.2541274356583556 0.4729253524363416 0.6422765104508645 1" class="collision"/>
+        <geom mesh="power_drill_collision_8" rgba="0.5307437661674116 0.14061738799644596 0.9072927203945556 1" class="collision"/>
+        <geom mesh="power_drill_collision_9" rgba="0.5935921479855598 0.3668759866276138 0.7948217993283037 1" class="collision"/>
+        <geom mesh="power_drill_collision_10" rgba="0.9596538348905652 0.7335826664695604 0.8187498182124566 1" class="collision"/>
+        <geom mesh="power_drill_collision_11" rgba="0.10493237787029375 0.4952654524629272 0.04073088980505779 1" class="collision"/>
+        <geom mesh="power_drill_collision_12" rgba="0.4384399860181737 0.4684522627275032 0.6050750796954381 1" class="collision"/>
+        <geom mesh="power_drill_collision_13" rgba="0.7953698684416379 0.8313660455486428 0.48576900931209366 1" class="collision"/>
+        <geom mesh="power_drill_collision_14" rgba="0.14119076224425775 0.9749876616392558 0.6455913668150313 1" class="collision"/>
+        <geom mesh="power_drill_collision_15" rgba="0.41746608775350924 0.9618174610942302 0.07723358259557278 1" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>
